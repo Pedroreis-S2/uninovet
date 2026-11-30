@@ -16,6 +16,8 @@
 
 .PHONY: help up uninovet logs ps rebuild down
 
+
+# comandos:
 help:
 	@echo make up      : sobe o UninoVet nas portas 3000, 5000 e 8080
 	@echo make logs    : logs de todos os servicos
